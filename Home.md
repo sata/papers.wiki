@@ -2,7 +2,7 @@ Grouping links of interests for now. Scattered across my org-roam files too. But
 
 # Linux kernel
 ## io_uring
-* :heavy_check_mark: :+1: https://thenewstack.io/how-io_uring-and-ebpf-will-revolutionize-programming-in-linux/
+* :heavy_check_mark: https://thenewstack.io/how-io_uring-and-ebpf-will-revolutionize-programming-in-linux/
 * https://developers.mattermost.com/blog/hands-on-iouring-go/
 
 # Documentation of Architecture
