@@ -3,6 +3,7 @@ Grouping links of interests for now. Scattered across my org-roam files too. But
 # Linux kernel
 ## io_uring
 * https://thenewstack.io/how-io_uring-and-ebpf-will-revolutionize-programming-in-linux/
+* https://lwn.net/Articles/810414/
 * :eyes: https://developers.mattermost.com/blog/hands-on-iouring-go/
 * :eyes: https://kernel.dk/io_uring.pdf
 
