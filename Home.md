@@ -2,7 +2,8 @@ Grouping links of interests for now. Scattered across my org-roam files too. But
 
 # Linux kernel
 ## io_uring
-* https://thenewstack.io/how-io_uring-and-ebpf-will-revolutionize-programming-in-linux/
+* :heavy_check_mark: :+1: https://thenewstack.io/how-io_uring-and-ebpf-will-revolutionize-programming-in-linux/
+* https://developers.mattermost.com/blog/hands-on-iouring-go/
 
 # Documentation of Architecture
 * [Rust analyzer example](https://github.com/rust-analyzer/rust-analyzer/blob/d7c99931d05e3723d878bea5dc26766791fa4e69/docs/dev/architecture.md)
