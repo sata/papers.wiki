@@ -10,3 +10,6 @@ Grouping links of interests for now. Scattered across my org-roam files too. But
 # Documentation of Architecture
 * [Rust analyzer example](https://github.com/rust-analyzer/rust-analyzer/blob/d7c99931d05e3723d878bea5dc26766791fa4e69/docs/dev/architecture.md)
   * [Nygard's ADR](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) is a good way of tracking _change_ however, rust-analyzer architecture document is a good example of maintaing a architecture _view_ of a system
+
+# Reading recommendations
+* https://huth.me/blog/my-staff-software-engineering-reading-list/
