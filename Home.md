@@ -8,7 +8,7 @@ Grouping links of interests for now. Scattered across my org-roam files too. But
 * :eyes: https://kernel.dk/io_uring.pdf
 
 # Go
-* [Block Profiling in Go](https://github.com/DataDog/go-profiler-notes/blob/main/block.md)
+* :eyes: [Block Profiling in Go](https://github.com/DataDog/go-profiler-notes/blob/main/block.md)
 
 # Documentation of Architecture
 * [Rust analyzer example](https://github.com/rust-analyzer/rust-analyzer/blob/d7c99931d05e3723d878bea5dc26766791fa4e69/docs/dev/architecture.md)
