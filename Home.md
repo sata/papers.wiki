@@ -8,8 +8,55 @@ Grouping links of interests for now. Scattered across my org-roam files too. But
 * :eyes: https://kernel.dk/io_uring.pdf
 
 # Go
+
 * :eyes: [Block Profiling in Go](https://github.com/DataDog/go-profiler-notes/blob/main/block.md)
 * [go-systemd](https://github.com/coreos/go-systemd/tree/master/examples/activation/httpserver)
+## Concurrency
+### Basics
+* https://golang.org/doc/effective_go#concurrency
+* https://golang.org/doc/effective_go#channels
+
+### Reflections
+* https://gobyexample.com/non-blocking-channel-operations
+* https://go101.org/article/channel-closing.html
+* https://github.com/ipfs/go-ipfs/issues/5810
+* https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/
+* https://rakyll.org/leakingctx/
+* https://dave.cheney.net/practical-go/presentations/qcon-china.html#_never_start_a_goroutine_without_knowning_when_it_will_stop
+
+The fact that it's mentioned in [MutexOrChannel](https://github.com/golang/go/wiki/MutexOrChannel) that it's better to sync state over mutex, hints at what limitations channels have. 
+
+The inability to non-destructively observe if a channel is closed or not is an inconvenience but not a deal-breaker as you can have a signal channel where the closer is the receiver to indicate if long-running goroutine is not taking requests or not. Following
+```
+select {
+	case <-u.stopped:
+		return nil, StoppedErr
+	default:
+	}
+```
+
+Giving you the ability to the following.
+
+The same use of select statement with timers can mimic request sending as in Erlang with timeouts:
+
+```
+	select {
+	case <-time.After(reqTimeout):
+		return nil, TimedoutErr
+	case u.requests <- r:
+	}
+```
+
+However, if you do this your code suddenly becomes very verbose, particularly if you have a response channel to let the other goroutine respond on.
+
+This feels very primitive and unorganised in comparison with Erlang, particularly when comparing `gen_servers` and `supervisors`. The lack of linking processes and mailboxes makes it however hard to translate those concepts into clean code. It's possible, and I should investigate [suture](https://github.com/thejerf/suture/) more. However, the discussion on [go-ipfs](https://github.com/ipfs/go-ipfs/issues/5810) resonates well. I'm considering to draw the conclusion that, if you have a long-running service with the state and you need to manage concurrency over channels, you probably want to break it out into its own service, or rewrite it. If it's many readers and one writer, mutex will work fine.
+
+Coming from Erlang mindset, this feels very unnatural and dirty. Mutexes are not as robust and easy to handle as messages with the structure of OTP. Timeouts are good for reliability and the ability to crash and recover from a clean state without polluting your business logic with recovery code. 
+
+How do you timeout access to a mutex wrapped map? You don't, you just have to be careful with locks and rely heavily on defers. 
+
+Using context Cancel functions for shutdown/cleanup works fairly well. 
+
 
 # Documentation of Architecture
 * [Rust analyzer example](https://github.com/rust-analyzer/rust-analyzer/blob/d7c99931d05e3723d878bea5dc26766791fa4e69/docs/dev/architecture.md)
