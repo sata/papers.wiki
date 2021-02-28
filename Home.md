@@ -26,7 +26,8 @@ Grouping links of interests for now. Scattered across my org-roam files too. But
 
 The fact that it's mentioned in [MutexOrChannel](https://github.com/golang/go/wiki/MutexOrChannel) that it's better to sync state over mutex, hints at what limitations channels have. 
 
-The inability to non-destructively observe if a channel is closed or not is an inconvenience but not a deal-breaker as you can have a signal channel where the closer is the receiver to indicate if long-running goroutine is not taking requests or not. Following
+The inability to non-destructively observe if a channel is closed or not is an inconvenience but not a deal-breaker as you can have a signal channel in the opposite direction for long-running goroutine to indicate that it's stopped processing requests.
+
 ```
 select {
 	case <-u.stopped:
@@ -57,6 +58,23 @@ How do you timeout access to a mutex wrapped map? You don't, you just have to be
 
 Using context Cancel functions for shutdown/cleanup works fairly well. 
 
+```
+for {
+	select {
+	case <-ctx.Done():
+		u.close(ctx.Err())
+		return
+	default:
+		select {
+		case r := <- another_channel:
+                ...
+		}
+	}
+```
+
+Can be used to establish one channel's priority over another. As case statements do not infer any priority order, now would have to do the above to prioritise if two channels had events _very close_ to each other and you want to process one over the other.
+
+Another indication where channels are simply too primitive for what I would like to use them for. If a concept of actors like Erlang existed, where every actor had it's own mailbox (i.e channel), it would make sense then to provide priority handlers to the mailbox, just like the order of gen_server handlers are evaluated in order. 
 
 # Documentation of Architecture
 * [Rust analyzer example](https://github.com/rust-analyzer/rust-analyzer/blob/d7c99931d05e3723d878bea5dc26766791fa4e69/docs/dev/architecture.md)
