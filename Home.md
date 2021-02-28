@@ -62,8 +62,7 @@ Using context Cancel functions for shutdown/cleanup works fairly well.
 for {
 	select {
 	case <-ctx.Done():
-		u.close(ctx.Err())
-		return
+        ...
 	default:
 		select {
 		case r := <- another_channel:
