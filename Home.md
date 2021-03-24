@@ -9,7 +9,7 @@ Grouping links of interests for now. Scattered across my org-roam files too. But
 
 # Go
 
-* https://github.com/dgryski/go-perfbook
+* [dgryski/go-perfbook](https://github.com/dgryski/go-perfbook)
 * :eyes: [Block Profiling in Go](https://github.com/DataDog/go-profiler-notes/blob/main/block.md)
 * [go-systemd](https://github.com/coreos/go-systemd/tree/master/examples/activation/httpserver)
 ## Concurrency
