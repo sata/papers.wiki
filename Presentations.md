@@ -1,0 +1,1 @@
+* ["Systems that run forever self-heal and scale"](https://www.youtube.com/watch?v=cNICGEwmXLU)
