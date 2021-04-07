@@ -1,32 +1,32 @@
-# Stack
+## Stack
 
 * :eyes: [Gotchas in the Go Network Packages Defaults](https://lobste.rs/s/chfmrw/gotchas_go_network_packages_defaults)
 * :eyes: [Block Profiling in Go](https://github.com/DataDog/go-profiler-notes/blob/main/block.md)
 * [explore supervisor trees](https://github.com/thejerf/reign#notification-settings)
 
-# Idioms
+## Idioms
 * https://dave.cheney.net/practical-go/presentations/gophercon-singapore-2019.html
 
-# OS
+## OS
 * [go-systemd](https://github.com/coreos/go-systemd/tree/master/examples/activation/httpserver)
 
-# Build
+## Build
 * https://carolynvanslyck.com/blog/2021/01/mage-is-my-favorite-make/
 
-# Observability
+## Observability
 * https://golang.org/pkg/runtime/metrics/
 * https://github.com/felixge/httpsnoop
 
-# Performance
+## Performance
 * [dgryski/go-perfbook](https://github.com/dgryski/go-perfbook)
 * https://github.com/DataDog/go-profiler-notes
 
-# Concurrency
+## Concurrency
 ## Basics
 * https://golang.org/doc/effective_go#concurrency
 * https://golang.org/doc/effective_go#channels
 
-## Reflections
+### Reflections
 * https://gobyexample.com/non-blocking-channel-operations
 * https://go101.org/article/channel-closing.html
 * https://github.com/ipfs/go-ipfs/issues/5810
