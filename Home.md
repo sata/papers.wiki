@@ -1,11 +1,6 @@
-Grouping links of interests for now. Scattered across my org-roam files too. But these are the ones I find interesting enough to keep here.
+# See sub-pages -->
 
-# Linux kernel
-## io_uring
-* https://thenewstack.io/how-io_uring-and-ebpf-will-revolutionize-programming-in-linux/
-* https://lwn.net/Articles/810414/
-* :eyes: https://developers.mattermost.com/blog/hands-on-iouring-go/
-* :eyes: https://kernel.dk/io_uring.pdf
+Grouping links of interests for now. Scattered across my org-roam files too. But these are the ones I find interesting enough to keep here.
 
 # Documentation of Architecture
 * [Rust analyzer example](https://github.com/rust-analyzer/rust-analyzer/blob/d7c99931d05e3723d878bea5dc26766791fa4e69/docs/dev/architecture.md)
