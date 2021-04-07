@@ -10,6 +10,7 @@ Grouping links of interests for now. Scattered across my org-roam files too. But
 # Go
 
 * [dgryski/go-perfbook](https://github.com/dgryski/go-perfbook)
+* :eyes: [Gotchas in the Go Network Packages Defaults](https://lobste.rs/s/chfmrw/gotchas_go_network_packages_defaults)
 * :eyes: [Block Profiling in Go](https://github.com/DataDog/go-profiler-notes/blob/main/block.md)
 * [go-systemd](https://github.com/coreos/go-systemd/tree/master/examples/activation/httpserver)
 ## Concurrency
