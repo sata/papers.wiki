@@ -1,14 +1,16 @@
+# Reading
 
 * [dgryski/go-perfbook](https://github.com/dgryski/go-perfbook)
 * :eyes: [Gotchas in the Go Network Packages Defaults](https://lobste.rs/s/chfmrw/gotchas_go_network_packages_defaults)
 * :eyes: [Block Profiling in Go](https://github.com/DataDog/go-profiler-notes/blob/main/block.md)
 * [go-systemd](https://github.com/coreos/go-systemd/tree/master/examples/activation/httpserver)
-## Concurrency
-### Basics
+
+# Concurrency
+## Basics
 * https://golang.org/doc/effective_go#concurrency
 * https://golang.org/doc/effective_go#channels
 
-### Reflections
+## Reflections
 * https://gobyexample.com/non-blocking-channel-operations
 * https://go101.org/article/channel-closing.html
 * https://github.com/ipfs/go-ipfs/issues/5810
@@ -65,4 +67,4 @@ for {
 
 Can be used to establish one channel's priority over another. As case statements do not infer any priority order, now would have to do the above to prioritise if two channels had events _very close_ to each other and you want to process one over the other.
 
-Another indication where channels are simply too primitive for what I would like to use them for. If a concept of actors like Erlang existed, where every actor had it's own mailbox (i.e channel), it would make sense then to provide priority handlers to the mailbox, just like the order of gen_server handlers are evaluated in order. 
+Another indication where channels are simply too primitive for what I would like to use them for. If a concept of actors like Erlang existed, where every actor had its own mailbox (i.e channel), it would make sense then to provide priority handlers to the mailbox, just like the order of gen_server handlers are evaluated in order. 
