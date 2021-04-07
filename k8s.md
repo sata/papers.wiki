@@ -1,11 +1,11 @@
-# Stack
+## Stack
 * :eyes: https://deepsource.io/blog/zero-downtime-deployment/
 
-# Infra as CRD? 
+## Infra as CRD? 
 * https://crossplane.io/
 
-# GitOps
+## GitOps
 * https://github.com/fluxcd/source-controller
 
-# Tracing
+## Tracing
 * [Pixie - k8s](https://docs.pixielabs.ai/using-pixie/code-tracing/)
