@@ -6,3 +6,6 @@
 
 # GitOps
 * https://github.com/fluxcd/source-controller
+
+# Tracing
+* [Pixie - k8s](https://docs.pixielabs.ai/using-pixie/code-tracing/)
