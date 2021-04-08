@@ -15,3 +15,6 @@
 * https://github.com/iovisor/bcc/blob/master/docs/reference_guide.md#3-perf_submit
 * https://www.grant.pizza/blog/tracing-go-functions-with-ebpf-part-2/
 * https://www.schu.io/gobpf_-_utilizing_eBPF_from_Go.pdf
+
+## Processing
+* [Glommio details](https://www.datadoghq.com/blog/engineering/introducing-glommio/)
