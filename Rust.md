@@ -6,3 +6,8 @@
 ## Resources
 * https://loige.co/where-to-go-to-learn-rust-in-2021/
 * https://crates.io/
+
+## IO Uring + Rust
+* [Glommio](https://github.com/DataDog/glommio/)
+* [Ringbahn](https://boats.gitlab.io/blog/post/ringbahn/)
+* [Rio](https://github.com/spacejam/rio)
