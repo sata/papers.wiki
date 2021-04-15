@@ -1,6 +1,9 @@
 ## Stack
 * :eyes: https://deepsource.io/blog/zero-downtime-deployment/
 
+## Landscape
+* https://landscape.cncf.io/
+
 ## Infra as CRD? 
 * https://crossplane.io/
 
