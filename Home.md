@@ -3,7 +3,9 @@
 Grouping links of interests for now. Scattered across my org-roam files too. But these are the ones I find interesting enough to keep here.
 
 ## Motivational
-* https://jacobian.org/2021/apr/7/embrace-the-grind/ 
+* https://jacobian.org/2021/apr/7/embrace-the-grind/
+* https://css-tricks.com/the-importance-of-career-laddering/
+
 ## Naming
 * :eyes: https://hackernoon.com/software-complexity-naming-6e02e7e6c8cb
 
