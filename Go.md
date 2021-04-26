@@ -3,6 +3,7 @@
 * :eyes: [Gotchas in the Go Network Packages Defaults](https://lobste.rs/s/chfmrw/gotchas_go_network_packages_defaults)
 * :eyes: [Block Profiling in Go](https://github.com/DataDog/go-profiler-notes/blob/main/block.md)
 * [explore supervisor trees](https://github.com/thejerf/reign#notification-settings)
+* :eyes [Darker Corners of Go](https://rytisbiel.com/2021/03/06/darker-corners-of-go/)
 
 ## Idioms
 * https://dave.cheney.net/practical-go/presentations/gophercon-singapore-2019.html
