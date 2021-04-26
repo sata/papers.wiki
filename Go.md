@@ -6,6 +6,7 @@
 
 ## Idioms
 * https://dave.cheney.net/practical-go/presentations/gophercon-singapore-2019.html
+* [Don't defer Close() on writable files](https://www.joeshaw.org/dont-defer-close-on-writable-files/)
 
 ## OS
 * [go-systemd](https://github.com/coreos/go-systemd/tree/master/examples/activation/httpserver)
