@@ -12,6 +12,7 @@
 
 ## Tracing
 * [Pixie - k8s](https://docs.pixielabs.ai/using-pixie/code-tracing/)
+* [Inspektor gadget](https://kinvolk.io/docs/inspektor-gadget/latest)
 
 ## Chaos
 * https://chaos-mesh.org/
